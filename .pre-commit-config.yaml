@@ -8,7 +8,7 @@ default_language_version:
 
 repos:
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: v4.20.5
+    rev: v4.20.6
     hooks:
       - id: commitizen
 
